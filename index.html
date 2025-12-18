@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" type="image/png" href="./images/favicon.png" />
+
+  <title>
+    Kuniganti Joshitha | Portfolio Website.
+  </title>
+
+  <meta name="description" content="Add small description of yourslef.">
+  <!-- Add some coding keywords below, Ex: (React, CSS etc) -->
+  <meta name="keywords" content="Put your name, skills and some coding keywords" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+
+  <!-- ***** Header ***** -->
+
+  <header class="header" role="banner" id="top">
+    <div class="row">
+      <nav class="nav" role="navigation">
+        <ul class="nav__items">
+          <li class="nav__item"><a href="#work" class="nav__link">Work</a></li>
+          <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+          <li class="nav__item">
+            <a href="#about" class="nav__link">About</a>
+          </li>
+          <li class="nav__item">
+            <a href="#contact" class="nav__link">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+    <div class="header__text-box row">
+      <div class="header__text">
+        <h1 class="heading-primary">
+          <span>Kuniganti Joshitha</span>
+        </h1>
+        <p>A Web Developer based in Vizag, Andhrapradesh</p>
+        <a href="#contact" class="btn btn--pink">Get in touch</a>
+      </div>
+    </div>
+  </header>
+
+  <main role="main">
+
+    <!-- ***** Work ***** -->
+
+    <section class="work" id="work">
+      <div class="row">
+        <h2>My Work</h2>
+        <div class="work__boxes">
+
+          <!-- Each div with the work__box class is a project. -->
+
+          <div class="work__box">
+  <div class="work__text">
+    <h3>Foodify – Online Food Ordering System</h3>
+    <p>
+      A full-stack food ordering web application that allows users to browse restaurants,
+      add items to cart, place orders, and complete secure online payments. The system
+      includes user authentication, real-time order tracking, and an admin dashboard
+      for managing food items and orders.
+    </p>
+
+    <ul class="work__list">
+      <li>React.js</li>
+      <li>Node.js</li>
+      <li>Express.js</li>
+      <li>MongoDB</li>
+      <li>Razorpay</li>
+    </ul>
+
+    <div class="work__links">
+      <a href="https://food-delivery-three-pi.vercel.app/" target="_blank" class="link__text">
+        Visit Site <span>&rarr;</span>
+      </a>
+      <a href="https://github.com/Joshitha-03/Food-Delivery.git" title="View Source Code" target="_blank">
+        <img src="./images/github.svg" class="work__code" alt="GitHub">
+      </a>
+    </div>
+  </div>
+
+  <div class="work__image-box">
+    <img src="./images/Foodify.jpeg" class="work__image" alt="Foodify Project" />
+  </div>
+</div>
+
+
+  <div class="work__box">
+  <div class="work__text">
+    <h3>College Management System</h3>
+    <p>
+      A full-stack web application designed to automate and manage core academic
+      and administrative operations of a college. The system provides role-based
+      access for Admin, Faculty, and Students, enabling efficient management of
+      users, courses, attendance, exams, marks, study materials, and notices
+      through a centralized platform.
+    </p>
+
+    <ul class="work__list">
+      <li>React.js</li>
+      <li>Tailwind CSS</li>
+      <li>Node.js</li>
+      <li>Express.js</li>
+      <li>MongoDB</li>
+    </ul>
+
+    <div class="work__links">
+      <a href="https://college-management-system-azure.vercel.app/" target="_blank" class="link__text">
+        Visit Site <span>&rarr;</span>
+      </a>
+      <a href="https://github.com/Joshitha-03/College-Management-System.git" title="View Source Code" target="_blank">
+        <img src="./images/github.svg" class="work__code" alt="GitHub">
+      </a>
+    </div>
+  </div>
+
+  <div class="work__image-box">
+    <img src="./images/project2.jpeg" class="work__image" alt="College Management System Project" />
+  </div>
+</div>
+
+
+          <div class="work__box">
+  <div class="work__text">
+    <h3>Customer Purchase Prediction</h3>
+    <p>
+      A machine learning project that predicts whether a customer is likely to make a
+      purchase based on their online browsing behavior. The system performs data
+      preprocessing, feature scaling, and trains multiple classification models to
+      identify the best-performing algorithm for accurate prediction.
+    </p>
+
+    <ul class="work__list">
+      <li>Python</li>
+      <li>Pandas</li>
+      <li>NumPy</li>
+      <li>Scikit-learn</li>
+      <li>XGBoost</li>
+      <li>Gradio</li>
+    </ul>
+
+    <div class="work__links">
+      <a href="https://github.com/Joshitha-03/CustomerPurchasePrediction.git" target="_blank" class="link__text">
+        View Source Code <span>&rarr;</span>
+      </a>
+      <a href="https://github.com/Joshitha-03/CustomerPurchasePrediction.git" title="View Source Code" target="_blank">
+        <img src="./images/github.svg" class="work__code" alt="GitHub">
+      </a>
+    </div>
+  </div>
+
+  <div class="work__image-box">
+    <img src="./images/project3.jpeg" class="work__image" alt="Customer Purchase Prediction Project" />
+  </div>
+</div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="mini-projects">
+      <div class="row">
+      <h2>Mini Projects</h2>
+      <div class="work__boxes">
+       <div class="work__box">
+  <div class="work__text">
+    <h3>Sudoku Solver</h3>
+    <p>
+      A logic-based Sudoku solver that automatically solves a given puzzle using
+      backtracking algorithms. This project demonstrates strong problem-solving
+      skills and efficient use of recursion for constraint satisfaction.
+    </p>
+
+    <ul class="work__list">
+      <li>Java</li>
+      <li>Backtracking Algorithm</li>
+      <li>Html</li>
+      <li>Js</li>
+    </ul>
+
+    <div class="work__links">
+      <a href="https://github.com/Joshitha-03/sudokoSolver.git" target="_blank" class="link__text">
+        View Source Code <span>&rarr;</span>
+      </a>
+      <a href="https://github.com/Joshitha-03/Sudoku-Solver" title="View Source Code" target="_blank">
+        <img src="./images/github.svg" class="work__code" alt="GitHub">
+      </a>
+    </div>
+  </div>
+  <div class="work__image-box">
+    <img src="./images/sudoku.jpeg" class="work__image" alt="Susoku solver" />
+  </div>
+</div>
+
+<div class="work__box">
+  <div class="work__text">
+    <h3>Tree Visualizer</h3>
+    <p>
+      A visualization tool that graphically represents tree data structures and
+      their traversals. This project helps in understanding hierarchical data and
+      traversal algorithms in a visual and interactive way.
+    </p>
+
+    <ul class="work__list">
+      <li>JavaScript</li>
+      <li>HTML & CSS</li>
+      <li>Data Structures</li>
+    </ul>
+
+    <div class="work__links">
+      <a href="https://github.com/Joshitha-03/TreeVisualizer.git" target="_blank" class="link__text">
+        View Source Code <span>&rarr;</span>
+      </a>
+      <a href="https://github.com/Joshitha-03/TreeVisualizer.git" target="_blank">
+        <img src="./images/github.svg" class="work__code" alt="GitHub">
+      </a>
+    </div>
+  </div>
+   <div class="work__image-box">
+    <img src="./images/Tree.jpeg" class="work__image" alt="Tree Visualizer" />
+  </div>
+  </div>
+  </div>
+</section>
+
+
+
+
+    <!-- ***** Skills ***** -->
+
+<section class="skills" id="skills">
+   
+  <div class="row">
+    <h2>Skills</h2>
+    <div class="skills__logos">
+      <div class="skill-item">
+        <img src="images/html.jpg" alt="HTML">
+        <p>HTML</p>
+      </div>
+      <div class="skill-item">
+        <img src="images/css.jpg" alt="CSS">
+        <p>CSS</p>
+      </div>
+      <div class="skill-item">
+        <img src="images/js2.jpg" alt="JavaScript">
+        <p>JavaScript</p>
+      </div>
+      <div class="skill-item">
+        <img src="images/mern.png" alt="MERN" class="mernlogo">
+        <p>MERN</p>
+      </div>
+      <div class="skill-item">
+        <img src="images/java.png" alt="Java">
+        <p>Java</p>
+      </div>
+      <div class="skill-item">
+        <img src="images/python.jpg" alt="Python">
+        <p>Python</p>
+      </div>
+      <div class="skill-item">
+        <img src="images/php.png" alt="PHP">
+        <p>PHP</p>
+      </div>
+      <div class="skill-item">
+        <img src="images/mysql.png" alt="MySQL">
+        <p>MySQL</p>
+      </div>
+      <div class="skill-item">
+        <img src="images/git.jpg" alt="Git">
+        <p>Git</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+    <!-- ***** About ***** -->
+    <section class="about" id="about">
+  <div class="row">
+    <h2>About Me</h2>
+
+    <div class="about__content">
+
+      <div class="about__text">
+        <p>
+          I am a passionate Full-Stack Web Developer skilled in HTML, CSS, JavaScript, MERN Stack,
+          PHP, Java, and Python. I enjoy building real-world applications and have developed projects like an 
+          Online Library Management System, College Management System, and several mini projects including 
+          Tic-Tac-Toe, Tree Visualizer, Stone-Paper-Scissors, and Sudoku Solver.
+
+          I love solving problems, learning new technologies, and turning ideas into functional, user-friendly applications.
+          I am currently expanding my backend development abilities and preparing for professional roles in software development.
+        </p>
+
+        <!-- Resume Download Button -->
+        <a href="KunigantiJoshitha.pdf" download class="btn">Download Resume</a>
+      </div>
+
+      <div class="about__photo-container">
+        <img class="about__photo" src="images/myphoto.jpg" alt="Profile Photo" />
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <!-- ***** Contact ***** -->
+<section class="contact" id="contact">
+  <div class="row">
+    <h2>Get in Touch</h2>
+    <div class="contact__info">
+      <p>
+        Whether you want to discuss a project, collaborate, have a question, or just want to say "Hi 👋", 
+        feel free to reach out! I'm always open to exciting opportunities, feedback, or tech conversations.
+        The quickest way to contact me is through email — I’d love to hear from you. 😊
+      </p>
+
+      <!-- Replace with your email -->
+      <a href="mailto:kunigantijoshitha@gmail.com" class="btn">kunigantijoshitha@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ***** Footer ***** -->
+
+  <footer role="contentinfo" class="footer">
+    <div class="row">
+      <!-- Update the links to point to your accounts -->
+      <ul class="footer__social-links">
+        <li class="footer__social-link-item">
+          <a href="https://github.com/Joshitha-03" title="Link to Github Profile">
+            <img src="./images/github.svg" class="footer__social-image" alt="Github">
+          </a>
+        </li>
+        <li class="footer__social-link-item">
+          <a href="https://www.linkedin.com/in/joshithakuniganti/">
+            <img src="./images/linkedin.svg" title="Link to Linkedin Profile" class="footer__social-image" alt="Linkedin">
+          </a>
+        </li>
+      </ul>
+
+      
+      <p>
+        &copy; 2020 - Template designed & developed by Joshitha
+      </p>
+    </div>
+  </footer>
+
+  <a href="#top" class="back-to-top" title="Back to Top">
+    <img src="./images/arrow-up.svg" alt="Back to Top" class="back-to-top__image"/>
+  </a>
+  <script src="./index.js"></script>
+</body>
+
+</html>
